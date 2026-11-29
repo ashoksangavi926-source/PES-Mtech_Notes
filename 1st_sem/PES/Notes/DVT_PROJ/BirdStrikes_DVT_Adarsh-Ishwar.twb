@@ -1,0 +1,1710 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20253.25.1210.1815                               -->
+<workbook original-version='18.1' source-build='2025.3.1 (20253.25.1210.1815)' source-platform='win' version='18.1' xml:base='https://public.tableau.com' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <repository-location id='BirdStrikes_DVT_Adarsh-Ishwar' path='/workbooks' revision='1.0' />
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource hasconnection='false' inline='true' name='Parameters' version='18.1'>
+      <aliases enabled='yes' />
+      <column caption='Top Airlines' datatype='integer' name='[Parameter 1]' param-domain-type='list' role='measure' type='quantitative' value='5'>
+        <calculation class='tableau' formula='5' />
+        <members>
+          <member value='5' />
+          <member value='10' />
+        </members>
+      </column>
+    </datasource>
+    <datasource caption='Sheet1 (Fully_Cleaned_Bird_Strikes)' inline='true' name='federated.1r9ukaw0xjpipn1e9zu1l0an8zgm' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Fully_Cleaned_Bird_Strikes' name='excel-direct.0rfoy8v0dvg3nc19yepvt13yxqos'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/Shiva Kumar/Downloads/Fully_Cleaned_Bird_Strikes.xlsx' interpretationMode='0' password='' server='' validate='no' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.0rfoy8v0dvg3nc19yepvt13yxqos' name='Sheet1' table='[Sheet1$]' type='table'>
+          <columns gridOrigin='A1:Z10001:no:A1:Z10001:0' header='yes' outcome='2'>
+            <column datatype='string' name='Record ID' ordinal='0' />
+            <column datatype='string' name='Aircraft: Type' ordinal='1' />
+            <column datatype='string' name='Airport: Name' ordinal='2' />
+            <column datatype='string' name='Altitude bin' ordinal='3' />
+            <column datatype='string' name='Aircraft: Make/Model' ordinal='4' />
+            <column datatype='string' name='Wildlife: Number struck' ordinal='5' />
+            <column datatype='integer' name='Wildlife: Number Struck Actual' ordinal='6' />
+            <column datatype='string' name='Effect: Impact to flight' ordinal='7' />
+            <column datatype='date' name='FlightDate' ordinal='8' />
+            <column datatype='string' name='Effect: Indicated Damage' ordinal='9' />
+            <column datatype='integer' name='Aircraft: Number of engines?' ordinal='10' />
+            <column datatype='string' name='Aircraft: Airline/Operator' ordinal='11' />
+            <column datatype='string' name='Origin State' ordinal='12' />
+            <column datatype='string' name='When: Phase of flight' ordinal='13' />
+            <column datatype='string' name='Conditions: Precipitation' ordinal='14' />
+            <column datatype='boolean' name='Remains of wildlife collected?' ordinal='15' />
+            <column datatype='boolean' name='Remains of wildlife sent to Smithsonian' ordinal='16' />
+            <column datatype='string' name='Remarks' ordinal='17' />
+            <column datatype='string' name='Wildlife: Size' ordinal='18' />
+            <column datatype='string' name='Conditions: Sky' ordinal='19' />
+            <column datatype='string' name='Wildlife: Species' ordinal='20' />
+            <column datatype='string' name='Pilot warned of birds or wildlife?' ordinal='21' />
+            <column datatype='integer' name='Cost: Total $' ordinal='22' />
+            <column datatype='integer' name='Feet above ground' ordinal='23' />
+            <column datatype='integer' name='Number of people injured' ordinal='24' />
+            <column datatype='string' name='Is Aircraft Large?' ordinal='25' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:Z10001:no:A1:Z10001:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>2</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Record ID</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Record ID]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Record ID</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Aircraft: Type</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Aircraft: Type]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Aircraft: Type</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Airport: Name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Airport: Name]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Airport: Name</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Altitude bin</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Altitude bin]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Altitude bin</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Aircraft: Make/Model</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Aircraft: Make/Model]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Aircraft: Make/Model</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Wildlife: Number struck</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Wildlife: Number struck]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Wildlife: Number struck</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Wildlife: Number Struck Actual</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Wildlife: Number Struck Actual]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Wildlife: Number Struck Actual</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Effect: Impact to flight</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Effect: Impact to flight]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Effect: Impact to flight</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>FlightDate</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[FlightDate]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>FlightDate</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Effect: Indicated Damage</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Effect: Indicated Damage]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Effect: Indicated Damage</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Aircraft: Number of engines?</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Aircraft: Number of engines?]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Aircraft: Number of engines?</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Aircraft: Airline/Operator</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Aircraft: Airline/Operator]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Aircraft: Airline/Operator</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Origin State</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Origin State]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Origin State</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>When: Phase of flight</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[When: Phase of flight]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>When: Phase of flight</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Conditions: Precipitation</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Conditions: Precipitation]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Conditions: Precipitation</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Remains of wildlife collected?</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[Remains of wildlife collected?]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Remains of wildlife collected?</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WINBOOL&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Remains of wildlife sent to Smithsonian</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[Remains of wildlife sent to Smithsonian]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Remains of wildlife sent to Smithsonian</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WINBOOL&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Remarks</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Remarks]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Remarks</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Wildlife: Size</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Wildlife: Size]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Wildlife: Size</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Conditions: Sky</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Conditions: Sky]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Conditions: Sky</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Wildlife: Species</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Wildlife: Species]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Wildlife: Species</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Pilot warned of birds or wildlife?</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Pilot warned of birds or wildlife?]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Pilot warned of birds or wildlife?</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Cost: Total $</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Cost: Total $]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Cost: Total $</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Feet above ground</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Feet above ground]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Feet above ground</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Number of people injured</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Number of people injured]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Number of people injured</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Is Aircraft Large?</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Is Aircraft Large?]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Is Aircraft Large?</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Total Strikes' datatype='integer' name='[Calculation_2224914612809728]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNT([Aircraft: Airline/Operator])' />
+      </column>
+      <column caption='RANK' datatype='integer' name='[Calculation_2224914613731329]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='RANK(COUNT([__tableau_internal_object_id__].[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]))'>
+          <table-calc ordering-type='Rows' />
+        </calculation>
+      </column>
+      <column caption='% Contribution' datatype='real' default-format='p0.00%' name='[Calculation_2224914614013954]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNT([__tableau_internal_object_id__].[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]) / TOTAL(COUNT([__tableau_internal_object_id__].[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]))'>
+          <table-calc ordering-type='Rows' />
+        </calculation>
+      </column>
+      <column caption='Average per Year' datatype='real' name='[Calculation_2224914614235139]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNT([__tableau_internal_object_id__].[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]) / COUNTD(YEAR([FlightDate]))' />
+      </column>
+      <column caption='Flight Date' datatype='date' name='[FlightDate]' role='dimension' type='ordinal' />
+      <column datatype='string' name='[Origin State]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='Sheet1' datatype='table' name='[__tableau_internal_object_id__].[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]' role='measure' type='quantitative' />
+      <drill-paths>
+        <drill-path name='Airline Fleet Hierarchy'>
+          <field>[Aircraft: Airline/Operator]</field>
+          <field>[Aircraft: Make/Model]</field>
+        </drill-path>
+      </drill-paths>
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/SHIVAK~1/AppData/Local/Temp/TableauTemp/#TableauTemp_05w8gz40d1ocb91ax9ng10ocqp91.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='03/25/2026 07:43:31 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Record ID</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Record ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Record ID</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>25558</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Aircraft: Type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Aircraft: Type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Aircraft: Type</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Airport: Name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Airport: Name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Airport: Name</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>854</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Altitude bin</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Altitude bin]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Altitude bin</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Aircraft: Make/Model</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Aircraft: Make/Model]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Aircraft: Make/Model</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>338</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Wildlife: Number struck</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Wildlife: Number struck]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Wildlife: Number struck</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Wildlife: Number Struck Actual</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Wildlife: Number Struck Actual]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Wildlife: Number Struck Actual</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>70</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Effect: Impact to flight</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Effect: Impact to flight]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Effect: Impact to flight</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>FlightDate</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[FlightDate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>FlightDate</remote-alias>
+              <ordinal>8</ordinal>
+              <family>Sheet1</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>4769</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Effect: Indicated Damage</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Effect: Indicated Damage]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Effect: Indicated Damage</remote-alias>
+              <ordinal>9</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Aircraft: Number of engines?</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Aircraft: Number of engines?]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Aircraft: Number of engines?</remote-alias>
+              <ordinal>10</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Aircraft: Airline/Operator</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Aircraft: Airline/Operator]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Aircraft: Airline/Operator</remote-alias>
+              <ordinal>11</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>180</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Origin State</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Origin State]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Origin State</remote-alias>
+              <ordinal>12</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>86</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>When: Phase of flight</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[When: Phase of flight]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>When: Phase of flight</remote-alias>
+              <ordinal>13</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>14</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Conditions: Precipitation</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Conditions: Precipitation]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Conditions: Precipitation</remote-alias>
+              <ordinal>14</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>9</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Remains of wildlife collected?</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[Remains of wildlife collected?]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Remains of wildlife collected?</remote-alias>
+              <ordinal>15</ordinal>
+              <family>Sheet1</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Remains of wildlife sent to Smithsonian</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[Remains of wildlife sent to Smithsonian]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Remains of wildlife sent to Smithsonian</remote-alias>
+              <ordinal>16</ordinal>
+              <family>Sheet1</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Remarks</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Remarks]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Remarks</remote-alias>
+              <ordinal>17</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>9000</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Wildlife: Size</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Wildlife: Size]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Wildlife: Size</remote-alias>
+              <ordinal>18</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Conditions: Sky</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Conditions: Sky]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Conditions: Sky</remote-alias>
+              <ordinal>19</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Wildlife: Species</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Wildlife: Species]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Wildlife: Species</remote-alias>
+              <ordinal>20</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>299</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Pilot warned of birds or wildlife?</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Pilot warned of birds or wildlife?]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Pilot warned of birds or wildlife?</remote-alias>
+              <ordinal>21</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Cost: Total $</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Cost: Total $]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Cost: Total $</remote-alias>
+              <ordinal>22</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>959</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Feet above ground</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Feet above ground]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Feet above ground</remote-alias>
+              <ordinal>23</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>190</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Number of people injured</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Number of people injured]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Number of people injured</remote-alias>
+              <ordinal>24</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>17</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Is Aircraft Large?</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Is Aircraft Large?]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Is Aircraft Large?</remote-alias>
+              <ordinal>25</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout common-percentage='0.786624' dim-ordering='alphabetic' measure-ordering='alphabetic' parameter-percentage='0.213376' show-structure='true' user-set-layout-v2='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Sheet1' id='Sheet1_D0A30F548AB34D0493ADD1190BB26D8E'>
+            <properties context=''>
+              <relation connection='excel-direct.0rfoy8v0dvg3nc19yepvt13yxqos' name='Sheet1' table='[Sheet1$]' type='table'>
+                <columns gridOrigin='A1:Z10001:no:A1:Z10001:0' header='yes' outcome='2'>
+                  <column datatype='string' name='Record ID' ordinal='0' />
+                  <column datatype='string' name='Aircraft: Type' ordinal='1' />
+                  <column datatype='string' name='Airport: Name' ordinal='2' />
+                  <column datatype='string' name='Altitude bin' ordinal='3' />
+                  <column datatype='string' name='Aircraft: Make/Model' ordinal='4' />
+                  <column datatype='string' name='Wildlife: Number struck' ordinal='5' />
+                  <column datatype='integer' name='Wildlife: Number Struck Actual' ordinal='6' />
+                  <column datatype='string' name='Effect: Impact to flight' ordinal='7' />
+                  <column datatype='date' name='FlightDate' ordinal='8' />
+                  <column datatype='string' name='Effect: Indicated Damage' ordinal='9' />
+                  <column datatype='integer' name='Aircraft: Number of engines?' ordinal='10' />
+                  <column datatype='string' name='Aircraft: Airline/Operator' ordinal='11' />
+                  <column datatype='string' name='Origin State' ordinal='12' />
+                  <column datatype='string' name='When: Phase of flight' ordinal='13' />
+                  <column datatype='string' name='Conditions: Precipitation' ordinal='14' />
+                  <column datatype='boolean' name='Remains of wildlife collected?' ordinal='15' />
+                  <column datatype='boolean' name='Remains of wildlife sent to Smithsonian' ordinal='16' />
+                  <column datatype='string' name='Remarks' ordinal='17' />
+                  <column datatype='string' name='Wildlife: Size' ordinal='18' />
+                  <column datatype='string' name='Conditions: Sky' ordinal='19' />
+                  <column datatype='string' name='Wildlife: Species' ordinal='20' />
+                  <column datatype='string' name='Pilot warned of birds or wildlife?' ordinal='21' />
+                  <column datatype='integer' name='Cost: Total $' ordinal='22' />
+                  <column datatype='integer' name='Feet above ground' ordinal='23' />
+                  <column datatype='integer' name='Number of people injured' ordinal='24' />
+                  <column datatype='string' name='Is Aircraft Large?' ordinal='25' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>Bird Strikes</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Fully_Cleaned_Bird_Strikes)' name='federated.1r9ukaw0xjpipn1e9zu1l0an8zgm' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1r9ukaw0xjpipn1e9zu1l0an8zgm'>
+            <column datatype='string' name='[Aircraft: Airline/Operator]' role='dimension' type='nominal' />
+            <column caption='Total Strikes' datatype='integer' name='[Calculation_2224914612809728]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([Aircraft: Airline/Operator])' />
+            </column>
+            <column caption='RANK' datatype='integer' name='[Calculation_2224914613731329]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='RANK(COUNT([__tableau_internal_object_id__].[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]))'>
+                <table-calc ordering-type='Rows' />
+              </calculation>
+            </column>
+            <column caption='% Contribution' datatype='real' default-format='p0.00%' name='[Calculation_2224914614013954]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([__tableau_internal_object_id__].[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]) / TOTAL(COUNT([__tableau_internal_object_id__].[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]))'>
+                <table-calc ordering-type='Rows' />
+              </calculation>
+            </column>
+            <column caption='Average per Year' datatype='real' name='[Calculation_2224914614235139]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([__tableau_internal_object_id__].[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]) / COUNTD(YEAR([FlightDate]))' />
+            </column>
+            <column caption='Flight Date' datatype='date' name='[FlightDate]' role='dimension' type='ordinal' />
+            <column caption='Sheet1' datatype='table' name='[__tableau_internal_object_id__].[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]' role='measure' type='quantitative' />
+            <column-instance column='[__tableau_internal_object_id__].[Sheet1_D0A30F548AB34D0493ADD1190BB26D8E]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:Sheet1_D0A30F548AB34D0493ADD1190BB26D8E:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Aircraft: Airline/Operator]' derivation='None' name='[none:Aircraft: Airline/Operator:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_2224914612809728]' derivation='User' name='[usr:Calculation_2224914612809728:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_2224914613731329]' derivation='User' name='[usr:Calculation_2224914613731329:qk]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='Columns' />
+            </column-instance>
+            <column-instance column='[Calculation_2224914614013954]' derivation='User' name='[usr:Calculation_2224914614013954:qk]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='Columns' />
+            </column-instance>
+            <column-instance column='[Calculation_2224914614235139]' derivation='User' name='[usr:Calculation_2224914614235139:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1r9ukaw0xjpipn1e9zu1l0an8zgm].[none:Aircraft: Airline/Operator:nk]'>
+            <groupfilter function='level-members' level='[none:Aircraft: Airline/Operator:nk]' />
+          </filter>
+          <manual-sort column='[federated.1r9ukaw0xjpipn1e9zu1l0an8zgm].[none:Aircraft: Airline/Operator:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;SOUTHWEST AIRLINES&quot;</bucket>
+              <bucket>&quot;BUSINESS&quot;</bucket>
+              <bucket>&quot;AMERICAN AIRLINES&quot;</bucket>
+              <bucket>&quot;DELTA AIR LINES&quot;</bucket>
+              <bucket>&quot;AMERICAN EAGLE AIRLINES&quot;</bucket>
+              <bucket>&quot;SKYWEST AIRLINES&quot;</bucket>
+              <bucket>&quot;US AIRWAYS*&quot;</bucket>
+              <bucket>&quot;JETBLUE AIRWAYS&quot;</bucket>
+              <bucket>&quot;UPS AIRLINES&quot;</bucket>
+              <bucket>&quot;US AIRWAYS&quot;</bucket>
+              <bucket>&quot;UNITED AIRLINES&quot;</bucket>
+              <bucket>&quot;NORTHWEST AIRLINES&quot;</bucket>
+              <bucket>&quot;FRONTIER AIRLINES&quot;</bucket>
+              <bucket>&quot;AIRTRAN AIRWAYS&quot;</bucket>
+              <bucket>&quot;PRIVATELY OWNED&quot;</bucket>
+              <bucket>&quot;PINNACLE&quot;</bucket>
+              <bucket>&quot;EXPRESSJET (CONTINENTAL EXPRS)&quot;</bucket>
+              <bucket>&quot;CONTINENTAL AIRLINES&quot;</bucket>
+              <bucket>&quot;ATLANTIC SOUTHEAST&quot;</bucket>
+              <bucket>&quot;HAWAIIAN AIR&quot;</bucket>
+              <bucket>&quot;COMAIR AIRLINES&quot;</bucket>
+              <bucket>&quot;ALASKA AIRLINES&quot;</bucket>
+              <bucket>&quot;FEDEX EXPRESS&quot;</bucket>
+              <bucket>&quot;MESA AIRLINES&quot;</bucket>
+              <bucket>&quot;AIR WISCONSIN AIRLINES&quot;</bucket>
+              <bucket>&quot;MESABA AIRLINES&quot;</bucket>
+              <bucket>&quot;UNKNOWN&quot;</bucket>
+              <bucket>&quot;HORIZON AIR&quot;</bucket>
+              <bucket>&quot;ABX AIR&quot;</bucket>
+              <bucket>&quot;CHAUTAUQUA AIRLINES&quot;</bucket>
+              <bucket>&quot;PSA AIRLINES&quot;</bucket>
+              <bucket>&quot;GOVERNMENT&quot;</bucket>
+              <bucket>&quot;GREAT LAKES AIRLINES&quot;</bucket>
+              <bucket>&quot;AMERICA WEST AIRLINES&quot;</bucket>
+              <bucket>&quot;SPIRIT AIRLINES&quot;</bucket>
+              <bucket>&quot;ALOHA AIRLINES&quot;</bucket>
+              <bucket>&quot;ISLAND AIR&quot;</bucket>
+              <bucket>&quot;REPUBLIC AIRLINES&quot;</bucket>
+              <bucket>&quot;ATLANTIC COAST AIRLINES&quot;</bucket>
+              <bucket>&quot;PIEDMONT AIRLINES&quot;</bucket>
+              <bucket>&quot;ALLEGIANT AIR&quot;</bucket>
+              <bucket>&quot;AIR CANADA&quot;</bucket>
+              <bucket>&quot;COMMUTAIR&quot;</bucket>
+              <bucket>&quot;MILITARY&quot;</bucket>
+              <bucket>&quot;ASTAR AIR CARGO&quot;</bucket>
+              <bucket>&quot;FLIGHT OPTIONS&quot;</bucket>
+              <bucket>&quot;TRANS STATES AIRLINES&quot;</bucket>
+              <bucket>&quot;CAPE AIR&quot;</bucket>
+              <bucket>&quot;SHUTTLE AMERICA&quot;</bucket>
+              <bucket>&quot;COLGAN AIRWAYS&quot;</bucket>
+              <bucket>&quot;EXECUTIVE JET AVIATION&quot;</bucket>
+              <bucket>&quot;GULFSTREAM INTL AIRLINES&quot;</bucket>
+              <bucket>&quot;JAPAN AIRLINES&quot;</bucket>
+              <bucket>&quot;TRANS WORLD AIRLINES&quot;</bucket>
+              <bucket>&quot;AMERIFLIGHT&quot;</bucket>
+              <bucket>&quot;AIR CANADA JAZZ&quot;</bucket>
+              <bucket>&quot;MIDWEST AIRLINES&quot;</bucket>
+              <bucket>&quot;NETJETS AVIATION&quot;</bucket>
+              <bucket>&quot;COMPASS AIRLINES&quot;</bucket>
+              <bucket>&quot;ALLEGHENYAIRLINES&quot;</bucket>
+              <bucket>&quot;ATA AIRLINES&quot;</bucket>
+              <bucket>&quot;BRITISH AIRWAYS&quot;</bucket>
+              <bucket>&quot;EXECUTIVE JET MGMNT&quot;</bucket>
+              <bucket>&quot;USA 3000&quot;</bucket>
+              <bucket>&quot;AIR MIDWEST&quot;</bucket>
+              <bucket>&quot;GOJET AIRLINES&quot;</bucket>
+              <bucket>&quot;BOMBARDIER BUSINESS JET&quot;</bucket>
+              <bucket>&quot;NETJETS&quot;</bucket>
+              <bucket>&quot;INDEPENDENCE AIR&quot;</bucket>
+              <bucket>&quot;FREEDOM AIRLINES&quot;</bucket>
+              <bucket>&quot;AIRNET EXPRESS&quot;</bucket>
+              <bucket>&quot;SKYWAY AIRLINES&quot;</bucket>
+              <bucket>&quot;CITATIONAIR&quot;</bucket>
+              <bucket>&quot;FLIGHT EXPRESS&quot;</bucket>
+              <bucket>&quot;XOJET&quot;</bucket>
+              <bucket>&quot;MIDWAY AIRLINES&quot;</bucket>
+              <bucket>&quot;ATLAS AIR&quot;</bucket>
+              <bucket>&quot;US CUSTOMS AND BORDER PROTECTION&quot;</bucket>
+              <bucket>&quot;NORTH AMERICAN&quot;</bucket>
+              <bucket>&quot;VIRGIN AMERICA&quot;</bucket>
+              <bucket>&quot;LUFTHANSA&quot;</bucket>
+              <bucket>&quot;USA JET AIRLINES&quot;</bucket>
+              <bucket>&quot;CHICAGO EXPRESS&quot;</bucket>
+              <bucket>&quot;PENAIR&quot;</bucket>
+              <bucket>&quot;EMPIRE AIRLINES&quot;</bucket>
+              <bucket>&quot;MOUNTAIN AIR CARGO&quot;</bucket>
+              <bucket>&quot;AIR CARGO CARRIERS&quot;</bucket>
+              <bucket>&quot;RYAN INTL AIRLINES&quot;</bucket>
+              <bucket>&quot;PACIFIC ISLAND AVIATION&quot;</bucket>
+              <bucket>&quot;BOEING COMMERCIAL AIRPLANE GRP&quot;</bucket>
+              <bucket>&quot;SOUTHEAST AIRLINES&quot;</bucket>
+              <bucket>&quot;ALOHA AIR CARGO&quot;</bucket>
+              <bucket>&quot;SUN COUNTRY AIRLINES&quot;</bucket>
+              <bucket>&quot;SKYBUS AIRLINES&quot;</bucket>
+              <bucket>&quot;CENTRAL AIR SOUTHWEST&quot;</bucket>
+              <bucket>&quot;CCAIR&quot;</bucket>
+              <bucket>&quot;ADI SHUTTLE GROUP&quot;</bucket>
+              <bucket>&quot;XTRA AIRWAYS&quot;</bucket>
+              <bucket>&quot;TRANS AIR&quot;</bucket>
+              <bucket>&quot;SUPERIOR AVIATION&quot;</bucket>
+              <bucket>&quot;KITTY HAWK AIR CARGO&quot;</bucket>
+              <bucket>&quot;AMERISTAR JET CHARTER&quot;</bucket>
+              <bucket>&quot;ALL NIPPON AIRWAYS&quot;</bucket>
+              <bucket>&quot;AIR TRANSPORT INTL&quot;</bucket>
+              <bucket>&quot;AIR GEORGIAN&quot;</bucket>
+              <bucket>&quot;AER LINGUS&quot;</bucket>
+              <bucket>&quot;WESTJET&quot;</bucket>
+              <bucket>&quot;VIRGIN ATLANTIC&quot;</bucket>
+              <bucket>&quot;THOMSONFLY&quot;</bucket>
+              <bucket>&quot;PACIFIC WINGS&quot;</bucket>
+              <bucket>&quot;MARTINAIRE&quot;</bucket>
+              <bucket>&quot;CHINA AIRLINES&quot;</bucket>
+              <bucket>&quot;BANKAIR&quot;</bucket>
+              <bucket>&quot;AIR JAMAICA&quot;</bucket>
+              <bucket>&quot;WORLD AIRWAYS&quot;</bucket>
+              <bucket>&quot;WIGGINS AIRWAYS&quot;</bucket>
+              <bucket>&quot;WESTAIR&quot;</bucket>
+              <bucket>&quot;VANGUARD AIRLINES&quot;</bucket>
+              <bucket>&quot;SKYSERVICE AIRLINES&quot;</bucket>
+              <bucket>&quot;QANTAS&quot;</bucket>
+              <bucket>&quot;ISLAND AIRLINES&quot;</bucket>
+              <bucket>&quot;EVERGREEN INTL AIRLINES&quot;</bucket>
+              <bucket>&quot;EVA AIR&quot;</bucket>
+              <bucket>&quot;ERA AVIATION&quot;</bucket>
+              <bucket>&quot;CORPORATE AIR&quot;</bucket>
+              <bucket>&quot;CHAMPION AIR&quot;</bucket>
+              <bucket>&quot;CATHAY PACIFIC&quot;</bucket>
+              <bucket>&quot;TRANSMERIDIAN AIRLINES&quot;</bucket>
+              <bucket>&quot;POLAR AIR CARGO&quot;</bucket>
+              <bucket>&quot;NORTHERN AIR CARGO&quot;</bucket>
+              <bucket>&quot;MOKULELE AIRLINES&quot;</bucket>
+              <bucket>&quot;MIAMI AIR INTL&quot;</bucket>
+              <bucket>&quot;KALITTA AIR&quot;</bucket>
+              <bucket>&quot;FORD MOTOR&quot;</bucket>
+              <bucket>&quot;EXPRESS ONE INTL&quot;</bucket>
+              <bucket>&quot;EMIRATES&quot;</bucket>
+              <bucket>&quot;EMERY WORLDWIDE&quot;</bucket>
+              <bucket>&quot;CORPORATE AIRLINES&quot;</bucket>
+              <bucket>&quot;CAPITAL CARGO INTL&quot;</bucket>
+              <bucket>&quot;BOSTON-MAINE AIRWAYS&quot;</bucket>
+              <bucket>&quot;BIGSKY AIRLINES&quot;</bucket>
+              <bucket>&quot;AVANTAIR&quot;</bucket>
+              <bucket>&quot;ALASKA CENTRAL EXPRESS&quot;</bucket>
+              <bucket>&quot;AIR NEW ZEALAND&quot;</bucket>
+              <bucket>&quot;THOMAS COOK AIRLINES&quot;</bucket>
+              <bucket>&quot;SOUTHERN AIR&quot;</bucket>
+              <bucket>&quot;SKYWAY ENTERPRISES&quot;</bucket>
+              <bucket>&quot;SKY KING&quot;</bucket>
+              <bucket>&quot;PORTER AIRLINES&quot;</bucket>
+              <bucket>&quot;PAN AM&quot;</bucket>
+              <bucket>&quot;OMNI AIR INTL&quot;</bucket>
+              <bucket>&quot;MID-ATLANTIC FREIGHT&quot;</bucket>
+              <bucket>&quot;LYNX AVIATION&quot;</bucket>
+              <bucket>&quot;KOREAN AIR&quot;</bucket>
+              <bucket>&quot;FRONTIER FLYING SERVICE&quot;</bucket>
+              <bucket>&quot;FLIGHT LINE (AMERICAN CHECK)&quot;</bucket>
+              <bucket>&quot;EXPRESS NET AIRLINES&quot;</bucket>
+              <bucket>&quot;CSA AIR&quot;</bucket>
+              <bucket>&quot;CONTINENTAL MICRONESIA&quot;</bucket>
+              <bucket>&quot;CHANTILLY AIR&quot;</bucket>
+              <bucket>&quot;CASINO EXPRESS AIRLINES&quot;</bucket>
+              <bucket>&quot;BUSINESS AVIATION COURIER&quot;</bucket>
+              <bucket>&quot;AVIANCA&quot;</bucket>
+              <bucket>&quot;AIR TRANSAT&quot;</bucket>
+              <bucket>&quot;VISION AIRLINES&quot;</bucket>
+              <bucket>&quot;UFS-UNITED EXPRESS&quot;</bucket>
+              <bucket>&quot;TRADEWINDS AIRLINES&quot;</bucket>
+              <bucket>&quot;TACA INTL AIRLINES&quot;</bucket>
+              <bucket>&quot;SWISSAIR&quot;</bucket>
+              <bucket>&quot;SWISS INTL AIR LINES&quot;</bucket>
+              <bucket>&quot;SWIFT AIR&quot;</bucket>
+              <bucket>&quot;SINGAPORE AIRLINES&quot;</bucket>
+              <bucket>&quot;SILVERHAWK AVIATION CHARTER&quot;</bucket>
+              <bucket>&quot;SCENIC AIRLINES&quot;</bucket>
+              <bucket>&quot;RYAN AIR SERVICES&quot;</bucket>
+              <bucket>&quot;RAYTHEON TRAVEL AIR&quot;</bucket>
+              <bucket>&quot;RAM AIR FREIGHT&quot;</bucket>
+              <bucket>&quot;PRO AIR&quot;</bucket>
+              <bucket>&quot;PHOENIX AIR&quot;</bucket>
+              <bucket>&quot;MYTRAVEL AIRWAYS&quot;</bucket>
+              <bucket>&quot;MONARCH AIRLINES&quot;</bucket>
+              <bucket>&quot;MIDAMERICAJET&quot;</bucket>
+              <bucket>&quot;MARTINAIR&quot;</bucket>
+              <bucket>&quot;LUFTHANSA CARGO&quot;</bucket>
+              <bucket>&quot;LEGEND AIRLINES&quot;</bucket>
+              <bucket>&quot;KEY LIME AIR&quot;</bucket>
+              <bucket>&quot;JALWAYS&quot;</bucket>
+              <bucket>&quot;HOP-A-JET&quot;</bucket>
+              <bucket>&quot;FLIGHTSTAR&quot;</bucket>
+              <bucket>&quot;FLIGHT INTL&quot;</bucket>
+              <bucket>&quot;FAA&quot;</bucket>
+              <bucket>&quot;EXECUTIVE AIRLINES&quot;</bucket>
+              <bucket>&quot;EPPS AVIATION CHARTER&quot;</bucket>
+              <bucket>&quot;DB AVIATION (NORTHSHORE)&quot;</bucket>
+              <bucket>&quot;CUSTOM AIR TRANSPORT&quot;</bucket>
+              <bucket>&quot;CLAY LACY AVIATION&quot;</bucket>
+              <bucket>&quot;CENTURION CARGO&quot;</bucket>
+              <bucket>&quot;CAYMAN AIRWAYS&quot;</bucket>
+              <bucket>&quot;CARGOLUX AIRLINES INTL&quot;</bucket>
+              <bucket>&quot;CANJET AIRLINES&quot;</bucket>
+              <bucket>&quot;BUSINESS EXPRESS&quot;</bucket>
+              <bucket>&quot;BARON AVIATION SERVICES&quot;</bucket>
+              <bucket>&quot;ALPINE AIR&quot;</bucket>
+              <bucket>&quot;AIRPAC&quot;</bucket>
+              <bucket>&quot;AIR SUNSHINE&quot;</bucket>
+              <bucket>&quot;AIR FRANCE&quot;</bucket>
+              <bucket>&quot;AIR CHINA CARGO&quot;</bucket>
+              <bucket>&quot;AIR CHINA&quot;</bucket>
+              <bucket>&quot;AIR BC&quot;</bucket>
+              <bucket>&quot;AEROMEXICO&quot;</bucket>
+              <bucket>&quot;ACM AVIATION&quot;</bucket>
+              <bucket>&quot;ZANTOP INTL AIRLINES&quot;</bucket>
+              <bucket>&quot;WORLDWIDE JET CHARTER&quot;</bucket>
+              <bucket>&quot;WESTERN AIR EXPRESS&quot;</bucket>
+              <bucket>&quot;VOLARIS&quot;</bucket>
+              <bucket>&quot;UNIVERSAL JET AVIATION&quot;</bucket>
+              <bucket>&quot;ULTRAAIR&quot;</bucket>
+              <bucket>&quot;TURKISH AIRLINES&quot;</bucket>
+              <bucket>&quot;SUNWORLD INTL AIRLINES&quot;</bucket>
+              <bucket>&quot;SOUTHERN AIR TRANSPORT&quot;</bucket>
+              <bucket>&quot;SKYWAYS EXPRESS&quot;</bucket>
+              <bucket>&quot;SALMON AIR&quot;</bucket>
+              <bucket>&quot;QUEST DIAGNOSTICS&quot;</bucket>
+              <bucket>&quot;QATAR AMIRI FLIGHT&quot;</bucket>
+              <bucket>&quot;PLANET AIRWAYS&quot;</bucket>
+              <bucket>&quot;PHI INC&quot;</bucket>
+              <bucket>&quot;PERIMETER AIRLINES&quot;</bucket>
+              <bucket>&quot;PACE AIRLINES&quot;</bucket>
+              <bucket>&quot;PACCAIR (PRO AIRE) CARGO&quot;</bucket>
+              <bucket>&quot;NIPPON CARGO AIRLINES&quot;</bucket>
+              <bucket>&quot;NATIONAL AIRLINES&quot;</bucket>
+              <bucket>&quot;NANTUCKET AIRLINES&quot;</bucket>
+              <bucket>&quot;MIDWEST AVIATION DIVISION&quot;</bucket>
+              <bucket>&quot;MEXICANA&quot;</bucket>
+              <bucket>&quot;MERLIN AIRWAYS&quot;</bucket>
+              <bucket>&quot;MAXJET AIRWAYS&quot;</bucket>
+              <bucket>&quot;MALEV&quot;</bucket>
+              <bucket>&quot;LYNDEN AIR CARGO&quot;</bucket>
+              <bucket>&quot;KLM ROYAL DUTCH AIRLINES&quot;</bucket>
+              <bucket>&quot;KITTY HAWK AIRWAYS&quot;</bucket>
+              <bucket>&quot;KENMORE AIR&quot;</bucket>
+              <bucket>&quot;KALITTA CHARTERS&quot;</bucket>
+              <bucket>&quot;KAISERAIR&quot;</bucket>
+              <bucket>&quot;JETCORP&quot;</bucket>
+              <bucket>&quot;ISLAND EXPRESS&quot;</bucket>
+              <bucket>&quot;ISLAND AIR CHARTERS&quot;</bucket>
+              <bucket>&quot;INTL FLIGHT TRAINING  ACADEMY&quot;</bucket>
+              <bucket>&quot;HARMONY AIRWAYS&quot;</bucket>
+              <bucket>&quot;HAGELAND AVIATION SERVICES&quot;</bucket>
+              <bucket>&quot;GRAND CANYON AIRLINES&quot;</bucket>
+              <bucket>&quot;GLOBESPAN AIRWAYS&quot;</bucket>
+              <bucket>&quot;FREEDOM AIR&quot;</bucket>
+              <bucket>&quot;FOCUS AIR&quot;</bucket>
+              <bucket>&quot;FLIGHTWORKS&quot;</bucket>
+              <bucket>&quot;FLIGHT INTERNATIONAL&quot;</bucket>
+              <bucket>&quot;FINNAIR&quot;</bucket>
+              <bucket>&quot;FALCON AIR EXPRESS&quot;</bucket>
+              <bucket>&quot;EXECUTIVE AIRSHARE&quot;</bucket>
+              <bucket>&quot;EXECAIRE&quot;</bucket>
+              <bucket>&quot;EAST COAST JETS&quot;</bucket>
+              <bucket>&quot;DELTA AIRELITE BUSINESS JETS&quot;</bucket>
+              <bucket>&quot;COPA AIRLINES&quot;</bucket>
+              <bucket>&quot;CONSORCIO AVIACSA&quot;</bucket>
+              <bucket>&quot;CHERRY-AIR&quot;</bucket>
+              <bucket>&quot;CHANNEL ISLANDS AVIATION&quot;</bucket>
+              <bucket>&quot;CENTRAL AIRWAYS&quot;</bucket>
+              <bucket>&quot;CASTLE AVIATION&quot;</bucket>
+              <bucket>&quot;CARGOJET AIRWAYS&quot;</bucket>
+              <bucket>&quot;CAPITAL CITY AIR CARRIER&quot;</bucket>
+              <bucket>&quot;CANADIAN REGIONAL AIRLINES&quot;</bucket>
+              <bucket>&quot;CANADIAN AIRLINES&quot;</bucket>
+              <bucket>&quot;C &amp; M AIRWAYS (RED WING)&quot;</bucket>
+              <bucket>&quot;BWIA WEST INDIES AIRWAYS&quot;</bucket>
+              <bucket>&quot;BRITANNIA AIRWAYS&quot;</bucket>
+              <bucket>&quot;BOMBARDIER BUSINESS JET SOLUTIONS&quot;</bucket>
+              <bucket>&quot;BIMINI ISLAND AIR&quot;</bucket>
+              <bucket>&quot;BERRY AVIATION&quot;</bucket>
+              <bucket>&quot;BERING AIR&quot;</bucket>
+              <bucket>&quot;AMERICAN JET INTL&quot;</bucket>
+              <bucket>&quot;ALITALIA&quot;</bucket>
+              <bucket>&quot;AIRTOURS INTL&quot;</bucket>
+              <bucket>&quot;AIRNOW&quot;</bucket>
+              <bucket>&quot;AIR TAHOMA&quot;</bucket>
+              <bucket>&quot;AIR ONTARIO&quot;</bucket>
+              <bucket>&quot;AIR LOGISTICS&quot;</bucket>
+              <bucket>&quot;AIR JAPAN&quot;</bucket>
+              <bucket>&quot;AIR AMERICA/TOTAL AIR&quot;</bucket>
+              <bucket>&quot;AEROLITORAL&quot;</bucket>
+              <bucket>&quot;AEROLINEAS EJECUTIVAS&quot;</bucket>
+              <bucket>&quot;AEROFLOT&quot;</bucket>
+              <bucket>&quot;AERO AIR&quot;</bucket>
+              <bucket>&quot;ABSA AEROLINHAS BRASILEIRAS&quot;</bucket>
+              <bucket>%all%</bucket>
+            </dictionary>
+          </manual-sort>
+          <slices>
+            <column>[federated.1r9ukaw0xjpipn1e9zu1l0an8zgm].[none:Aircraft: Airline/Operator:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='refline'>
+            <format attr='fill-above' id='refline0' value='#00000000' />
+            <format attr='fill-below' id='refline0' value='#00000000' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <tooltip column='[federated.1r9ukaw0xjpipn1e9zu1l0an8zgm].[usr:Calculation_2224914612809728:qk]' />
+              <tooltip column='[federated.1r9ukaw0xjpipn1e9zu1l0an8zgm].[usr:Calculation_2224914613731329:qk]' />
+              <tooltip column='[federated.1r9ukaw0xjpipn1e9zu1l0an8zgm].[usr:Calculation_2224914614013954:qk]' />
+              <tooltip column='[federated.1r9ukaw0xjpipn1e9zu1l0an8zgm].[usr:Calculation_2224914614235139:qk]' />
+            </encodings>
+            <reference-line axis-column='[federated.1r9ukaw0xjpipn1e9zu1l0an8zgm].[__tableau_internal_object_id__].[cnt:Sheet1_D0A30F548AB34D0493ADD1190BB26D8E:qk]' enable-instant-analytics='true' formula='average' id='refline0' label='Average Strikes' label-type='custom' probability='95' scope='per-table' value-column='[federated.1r9ukaw0xjpipn1e9zu1l0an8zgm].[__tableau_internal_object_id__].[cnt:Sheet1_D0A30F548AB34D0493ADD1190BB26D8E:qk]' z-order='1' />
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#757575'>Aircraft: Airline/Operator:&#9;</run>
+                <run bold='true'><![CDATA[<[federated.1r9ukaw0xjpipn1e9zu1l0an8zgm].[none:Aircraft: Airline/Operator:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>Total Strikes:&#9;</run>
+                <run bold='true'><![CDATA[<[federated.1r9ukaw0xjpipn1e9zu1l0an8zgm].[usr:Calculation_2224914612809728:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>RANK along Table (Down):&#9;</run>
+                <run bold='true'><![CDATA[<[federated.1r9ukaw0xjpipn1e9zu1l0an8zgm].[usr:Calculation_2224914613731329:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>% Contribution along Table (Down):	</run>
+                <run bold='true'><![CDATA[<[federated.1r9ukaw0xjpipn1e9zu1l0an8zgm].[usr:Calculation_2224914614013954:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>Average per Year:&#9;</run>
+                <run bold='true'><![CDATA[<[federated.1r9ukaw0xjpipn1e9zu1l0an8zgm].[usr:Calculation_2224914614235139:qk]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+          </pane>
+        </panes>
+        <rows>[federated.1r9ukaw0xjpipn1e9zu1l0an8zgm].[none:Aircraft: Airline/Operator:nk]</rows>
+        <cols>[federated.1r9ukaw0xjpipn1e9zu1l0an8zgm].[__tableau_internal_object_id__].[cnt:Sheet1_D0A30F548AB34D0493ADD1190BB26D8E:qk]</cols>
+      </table>
+      <simple-id uuid='{971C73CF-BFAB-42B9-88B2-242C44761892}' />
+    </worksheet>
+  </worksheets>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' maximized='true' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.1r9ukaw0xjpipn1e9zu1l0an8zgm].[none:Aircraft: Airline/Operator:nk]' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{F0FD5F29-94BC-4593-8858-655116E31B00}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Sheet 1' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
